@@ -1,5 +1,5 @@
 # LectureReadingNotes
-My Notes of Readings and Lectures (those not affiliated with my assigned coursework)
+My Notes of Readings and Lectures (I will try to avoid my assigned coursework, and find new interesting ones)
 
 ## Organization
 
